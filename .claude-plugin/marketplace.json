@@ -1,0 +1,11 @@
+{
+  "name": "tsk",
+  "plugins": [
+    {
+      "name": "tsk",
+      "description": "File-based project tracker CLI for managing tasks with priorities, statuses, tags, and activity logs",
+      "skills": ["./skills/tsk"],
+      "category": "development"
+    }
+  ]
+}

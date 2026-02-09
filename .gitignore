@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tgz
+.tsk/
+.agents/
+.claude/
+sample-projects/
+video/
+website/
