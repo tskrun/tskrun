@@ -1,6 +1,6 @@
 {
-  "name": "tsk",
-  "version": "1.0.0",
+  "name": "tskrun",
+  "version": "1.0.1",
   "description": "Lightweight, file-based project tracker CLI",
   "main": "dist/core/index.js",
   "types": "dist/core/index.d.ts",
@@ -19,15 +19,22 @@
     "test:watch": "vitest",
     "prepublishOnly": "npm run build && npm test"
   },
-  "keywords": ["task", "tracker", "cli", "project-management", "yaml", "kanban"],
+  "keywords": [
+    "task",
+    "tracker",
+    "cli",
+    "project-management",
+    "yaml",
+    "kanban"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tskrun/tskrun.git"
+    "url": "git+https://github.com/Vikasprogrammer/tskrun.git"
   },
-  "homepage": "https://github.com/tskrun/tskrun#readme",
+  "homepage": "https://github.com/Vikasprogrammer/tskrun#readme",
   "bugs": {
-    "url": "https://github.com/tskrun/tskrun/issues"
+    "url": "https://github.com/Vikasprogrammer/tskrun/issues"
   },
   "dependencies": {
     "chalk": "4.1.2",
